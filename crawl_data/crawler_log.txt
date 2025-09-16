@@ -1,0 +1,76 @@
+2025-05-21 16:07:31,742 [INFO] OVGU Crawler starting with max_pages=500, resume=False
+2025-05-21 16:07:31,742 [INFO] ====== WebDriver manager ======
+2025-05-21 16:07:35,426 [INFO] Get LATEST chromedriver version for google-chrome
+2025-05-21 16:07:35,500 [INFO] Get LATEST chromedriver version for google-chrome
+2025-05-21 16:07:35,550 [INFO] There is no [mac64] chromedriver "136.0.7103.94" for browser google-chrome "136.0.7103" in cache
+2025-05-21 16:07:35,557 [INFO] Get LATEST chromedriver version for google-chrome
+2025-05-21 16:07:35,684 [INFO] WebDriver version 136.0.7103.94 selected
+2025-05-21 16:07:35,685 [INFO] Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/136.0.7103.94/mac-arm64/chromedriver-mac-arm64.zip
+2025-05-21 16:07:35,685 [INFO] About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/136.0.7103.94/mac-arm64/chromedriver-mac-arm64.zip
+2025-05-21 16:07:35,771 [INFO] Driver downloading response is 200
+2025-05-21 16:07:36,493 [INFO] Get LATEST chromedriver version for google-chrome
+2025-05-21 16:07:36,609 [INFO] Driver has been saved in cache [/Users/deepaktalwar/.wdm/drivers/chromedriver/mac64/136.0.7103.94]
+2025-05-21 16:07:38,148 [INFO] Starting new crawl
+2025-05-21 16:07:58,256 [INFO] Progress: 10/500 pages crawled, 115 in queue
+2025-05-21 16:08:20,355 [INFO] Progress: 20/500 pages crawled, 195 in queue
+2025-05-21 16:08:43,373 [INFO] Progress: 30/500 pages crawled, 256 in queue
+2025-05-21 16:09:01,699 [INFO] Progress: 40/500 pages crawled, 283 in queue
+2025-05-21 16:09:21,732 [INFO] Progress: 50/500 pages crawled, 295 in queue
+2025-05-21 16:09:21,732 [INFO] Checkpoint saved: 50 pages visited, 295 pages in queue
+2025-05-21 16:09:44,798 [INFO] Progress: 60/500 pages crawled, 314 in queue
+2025-05-21 16:10:04,812 [INFO] Progress: 70/500 pages crawled, 426 in queue
+2025-05-21 16:10:24,040 [INFO] Progress: 80/500 pages crawled, 458 in queue
+2025-05-21 16:10:45,484 [INFO] Progress: 90/500 pages crawled, 543 in queue
+2025-05-21 16:11:07,955 [INFO] Progress: 100/500 pages crawled, 586 in queue
+2025-05-21 16:11:07,956 [INFO] Checkpoint saved: 100 pages visited, 586 pages in queue
+2025-05-21 16:11:28,546 [INFO] Progress: 110/500 pages crawled, 634 in queue
+2025-05-21 16:11:51,291 [INFO] Progress: 120/500 pages crawled, 668 in queue
+2025-05-21 16:12:10,958 [INFO] Progress: 130/500 pages crawled, 662 in queue
+2025-05-21 16:12:32,584 [INFO] Progress: 140/500 pages crawled, 687 in queue
+2025-05-21 16:12:53,858 [INFO] Progress: 150/500 pages crawled, 707 in queue
+2025-05-21 16:12:53,860 [INFO] Checkpoint saved: 150 pages visited, 707 pages in queue
+2025-05-21 16:13:12,048 [INFO] Progress: 160/500 pages crawled, 718 in queue
+2025-05-21 16:13:30,753 [INFO] Progress: 170/500 pages crawled, 737 in queue
+2025-05-21 16:13:49,396 [INFO] Progress: 180/500 pages crawled, 747 in queue
+2025-05-21 16:14:10,290 [INFO] Progress: 190/500 pages crawled, 753 in queue
+2025-05-21 16:14:28,820 [INFO] Progress: 200/500 pages crawled, 752 in queue
+2025-05-21 16:14:28,822 [INFO] Checkpoint saved: 200 pages visited, 752 pages in queue
+2025-05-21 16:14:49,340 [INFO] Progress: 210/500 pages crawled, 781 in queue
+2025-05-21 16:15:10,956 [INFO] Progress: 220/500 pages crawled, 807 in queue
+2025-05-21 16:15:30,267 [INFO] Progress: 230/500 pages crawled, 816 in queue
+2025-05-21 16:15:52,512 [INFO] Progress: 240/500 pages crawled, 834 in queue
+2025-05-21 16:16:11,472 [INFO] Progress: 250/500 pages crawled, 852 in queue
+2025-05-21 16:16:11,474 [INFO] Checkpoint saved: 250 pages visited, 852 pages in queue
+2025-05-21 16:16:32,134 [INFO] Progress: 260/500 pages crawled, 872 in queue
+2025-05-21 16:16:52,598 [INFO] Progress: 270/500 pages crawled, 890 in queue
+2025-05-21 16:17:10,507 [INFO] Progress: 280/500 pages crawled, 892 in queue
+2025-05-21 16:17:29,782 [INFO] Progress: 290/500 pages crawled, 885 in queue
+2025-05-21 16:17:47,694 [INFO] Progress: 300/500 pages crawled, 881 in queue
+2025-05-21 16:17:47,696 [INFO] Checkpoint saved: 300 pages visited, 881 pages in queue
+2025-05-21 16:18:06,912 [INFO] Progress: 310/500 pages crawled, 878 in queue
+2025-05-21 16:18:26,938 [INFO] Progress: 320/500 pages crawled, 878 in queue
+2025-05-21 16:18:47,803 [INFO] Progress: 330/500 pages crawled, 885 in queue
+2025-05-21 16:19:09,033 [INFO] Progress: 340/500 pages crawled, 886 in queue
+2025-05-21 16:19:28,026 [INFO] Progress: 350/500 pages crawled, 880 in queue
+2025-05-21 16:19:28,027 [INFO] Checkpoint saved: 350 pages visited, 880 pages in queue
+2025-05-21 16:19:48,407 [INFO] Progress: 360/500 pages crawled, 873 in queue
+2025-05-21 16:20:07,763 [INFO] Progress: 370/500 pages crawled, 867 in queue
+2025-05-21 16:20:25,663 [INFO] Progress: 380/500 pages crawled, 860 in queue
+2025-05-21 16:20:44,680 [INFO] Progress: 390/500 pages crawled, 853 in queue
+2025-05-21 16:21:06,295 [INFO] Progress: 400/500 pages crawled, 858 in queue
+2025-05-21 16:21:06,297 [INFO] Checkpoint saved: 400 pages visited, 858 pages in queue
+2025-05-21 16:21:26,682 [INFO] Progress: 410/500 pages crawled, 874 in queue
+2025-05-21 16:21:47,723 [INFO] Progress: 420/500 pages crawled, 889 in queue
+2025-05-21 16:22:08,952 [INFO] Progress: 430/500 pages crawled, 903 in queue
+2025-05-21 16:22:29,425 [INFO] Progress: 440/500 pages crawled, 918 in queue
+2025-05-21 16:22:48,387 [INFO] Progress: 450/500 pages crawled, 927 in queue
+2025-05-21 16:22:48,389 [INFO] Checkpoint saved: 450 pages visited, 927 pages in queue
+2025-05-21 16:23:09,492 [INFO] Progress: 460/500 pages crawled, 937 in queue
+2025-05-21 16:23:30,260 [INFO] Progress: 470/500 pages crawled, 951 in queue
+2025-05-21 16:23:49,764 [INFO] Progress: 480/500 pages crawled, 957 in queue
+2025-05-21 16:24:11,382 [INFO] Progress: 490/500 pages crawled, 975 in queue
+2025-05-21 16:24:29,658 [INFO] Progress: 500/500 pages crawled, 976 in queue
+2025-05-21 16:24:29,660 [INFO] Checkpoint saved: 500 pages visited, 976 pages in queue
+2025-05-21 16:24:29,661 [INFO] Checkpoint saved: 500 pages visited, 976 pages in queue
+2025-05-21 16:24:29,850 [INFO] Crawl completed. Total unique pages collected: 1476
+2025-05-21 16:24:29,850 [INFO] Results saved to: crawl_data/ovgu_links.txt

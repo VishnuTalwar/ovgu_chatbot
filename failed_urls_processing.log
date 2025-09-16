@@ -1,0 +1,227 @@
+2025-05-23 12:14:14,281 [INFO] Starting processing of failed URLs
+2025-05-23 12:14:14,281 [INFO] Loaded 24 failed URLs
+2025-05-23 12:14:14,353 [INFO] Found 1446 existing URLs in ovgu_content.jsonl
+2025-05-23 12:14:14,353 [INFO] Processing 24 failed URLs (skipping 0 already processed)
+2025-05-23 12:14:14,353 [INFO] Processing failed URL 1/24: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-23 12:14:21,966 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-23 12:14:30,571 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-23 12:14:39,483 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-23 12:14:47,987 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-23 12:14:57,197 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-23 12:14:57,198 [WARNING] Request error on attempt 5 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html: 404 Client Error: Not Found for url: https://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-23 12:14:57,198 [ERROR] All 5 attempts failed for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-23 12:14:57,199 [INFO] Processing failed URL 2/24: https://www.ovgu.de/en
+2025-05-23 12:15:03,969 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-23 12:15:11,661 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-23 12:15:19,613 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-23 12:15:26,266 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-23 12:15:34,758 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-23 12:15:34,758 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en: 404 Client Error: Not Found for url: https://www.ovgu.de/en
+2025-05-23 12:15:34,758 [ERROR] All 5 attempts failed for https://www.ovgu.de/en
+2025-05-23 12:15:34,759 [INFO] Processing failed URL 3/24: https://www.ovgu.de/en/-p-126
+2025-05-23 12:15:40,799 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-126
+2025-05-23 12:15:46,940 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-126
+2025-05-23 12:15:55,498 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-126
+2025-05-23 12:16:05,949 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-126
+2025-05-23 12:16:14,076 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-126
+2025-05-23 12:16:14,077 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-126: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-126
+2025-05-23 12:16:14,077 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-126
+2025-05-23 12:16:14,078 [INFO] Processing failed URL 4/24: https://www.ovgu.de/en/-p-13422
+2025-05-23 12:16:20,219 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13422
+2025-05-23 12:16:28,413 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13422
+2025-05-23 12:16:38,703 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13422
+2025-05-23 12:16:46,642 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13422
+2025-05-23 12:16:56,881 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13422
+2025-05-23 12:16:56,882 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-13422: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-13422
+2025-05-23 12:16:56,882 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-13422
+2025-05-23 12:16:56,883 [INFO] Processing failed URL 5/24: https://www.ovgu.de/en/-p-13426
+2025-05-23 12:17:02,719 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13426
+2025-05-23 12:17:10,500 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13426
+2025-05-23 12:17:18,896 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13426
+2025-05-23 12:17:28,755 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13426
+2025-05-23 12:17:37,945 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13426
+2025-05-23 12:17:37,946 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-13426: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-13426
+2025-05-23 12:17:37,946 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-13426
+2025-05-23 12:17:37,947 [INFO] Processing failed URL 6/24: https://www.ovgu.de/en/-p-13466
+2025-05-23 12:17:45,729 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13466
+2025-05-23 12:17:56,126 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13466
+2025-05-23 12:18:01,834 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13466
+2025-05-23 12:18:11,838 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13466
+2025-05-23 12:18:17,573 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13466
+2025-05-23 12:18:17,575 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-13466: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-13466
+2025-05-23 12:18:17,575 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-13466
+2025-05-23 12:18:17,576 [INFO] Processing failed URL 7/24: https://www.ovgu.de/en/-p-13492
+2025-05-23 12:18:23,602 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13492
+2025-05-23 12:18:34,161 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13492
+2025-05-23 12:18:43,686 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13492
+2025-05-23 12:18:53,516 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13492
+2025-05-23 12:19:03,451 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13492
+2025-05-23 12:19:03,451 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-13492: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-13492
+2025-05-23 12:19:03,452 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-13492
+2025-05-23 12:19:03,453 [INFO] Processing failed URL 8/24: https://www.ovgu.de/en/-p-13498
+2025-05-23 12:19:10,213 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13498
+2025-05-23 12:19:20,344 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13498
+2025-05-23 12:19:28,844 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13498
+2025-05-23 12:19:37,343 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13498
+2025-05-23 12:19:43,693 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13498
+2025-05-23 12:19:43,694 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-13498: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-13498
+2025-05-23 12:19:43,694 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-13498
+2025-05-23 12:19:43,696 [INFO] Processing failed URL 9/24: https://www.ovgu.de/en/-p-13871
+2025-05-23 12:19:50,245 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13871
+2025-05-23 12:19:56,801 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13871
+2025-05-23 12:20:04,914 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13871
+2025-05-23 12:20:14,696 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13871
+2025-05-23 12:20:22,196 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-13871
+2025-05-23 12:20:22,196 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-13871: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-13871
+2025-05-23 12:20:22,196 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-13871
+2025-05-23 12:20:22,198 [INFO] Processing failed URL 10/24: https://www.ovgu.de/en/-p-18
+2025-05-23 12:20:28,645 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-18
+2025-05-23 12:20:34,583 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-18
+2025-05-23 12:20:43,391 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-18
+2025-05-23 12:20:50,048 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-18
+2025-05-23 12:20:58,956 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-18
+2025-05-23 12:20:58,957 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-18: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-18
+2025-05-23 12:20:58,957 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-18
+2025-05-23 12:20:58,958 [INFO] Processing failed URL 11/24: https://www.ovgu.de/en/-p-42
+2025-05-23 12:21:06,741 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-42
+2025-05-23 12:21:12,373 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-42
+2025-05-23 12:21:20,768 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-42
+2025-05-23 12:21:29,534 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-42
+2025-05-23 12:21:38,690 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-42
+2025-05-23 12:21:38,691 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-42: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-42
+2025-05-23 12:21:38,691 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-42
+2025-05-23 12:21:38,691 [INFO] Processing failed URL 12/24: https://www.ovgu.de/en/-p-60
+2025-05-23 12:21:44,523 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-60
+2025-05-23 12:21:50,463 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-60
+2025-05-23 12:21:58,657 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-60
+2025-05-23 12:22:05,928 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-60
+2025-05-23 12:22:12,079 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-60
+2025-05-23 12:22:12,079 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-60: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-60
+2025-05-23 12:22:12,080 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-60
+2025-05-23 12:22:12,081 [INFO] Processing failed URL 13/24: https://www.ovgu.de/en/-p-78
+2025-05-23 12:22:19,031 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-78
+2025-05-23 12:22:29,579 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-78
+2025-05-23 12:22:40,231 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-78
+2025-05-23 12:22:50,164 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-78
+2025-05-23 12:22:58,969 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-78
+2025-05-23 12:22:58,969 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/-p-78: 404 Client Error: Not Found for url: https://www.ovgu.de/en/-p-78
+2025-05-23 12:22:58,969 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/-p-78
+2025-05-23 12:22:58,971 [INFO] Processing failed URL 14/24: https://www.ovgu.de/en/Kompass.html
+2025-05-23 12:23:06,656 [WARNING] HTTP error 404 for https://www.ovgu.de/en/Kompass.html
+2025-05-23 12:23:14,843 [WARNING] HTTP error 404 for https://www.ovgu.de/en/Kompass.html
+2025-05-23 12:23:20,679 [WARNING] HTTP error 404 for https://www.ovgu.de/en/Kompass.html
+2025-05-23 12:23:28,155 [WARNING] HTTP error 404 for https://www.ovgu.de/en/Kompass.html
+2025-05-23 12:23:35,836 [WARNING] HTTP error 404 for https://www.ovgu.de/en/Kompass.html
+2025-05-23 12:23:35,836 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en/Kompass.html: 404 Client Error: Not Found for url: https://www.ovgu.de/en/Kompass.html
+2025-05-23 12:23:35,836 [ERROR] All 5 attempts failed for https://www.ovgu.de/en/Kompass.html
+2025-05-23 12:23:35,838 [INFO] Processing failed URL 15/24: https://www.ovgu.de/en/researchfundingsupport.html
+2025-05-23 12:23:42,284 [WARNING] HTTP error 404 for https://www.ovgu.de/en/researchfundingsupport.html
+2025-05-23 12:23:49,060 [WARNING] HTTP error 404 for https://www.ovgu.de/en/researchfundingsupport.html
+2025-05-23 12:23:58,361 [WARNING] HTTP error 404 for https://www.ovgu.de/en/researchfundingsupport.html
+2025-05-23 12:24:07,879 [WARNING] HTTP error 404 for https://www.ovgu.de/en/researchfundingsupport.html
+2025-05-23 12:24:13,407 [INFO] Process interrupted by user
+2025-05-25 16:20:43,213 [INFO] Starting processing of failed URLs
+2025-05-25 16:20:43,213 [INFO] Loaded 24 failed URLs
+2025-05-25 16:20:43,300 [INFO] Found 1446 existing URLs in ovgu_content.jsonl
+2025-05-25 16:20:43,300 [INFO] Processing 24 failed URLs (skipping 0 already processed)
+2025-05-25 16:20:43,300 [INFO] Processing failed URL 1/24: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:20:51,586 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:20:58,547 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:21:04,996 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:21:11,046 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:21:20,473 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:21:20,474 [WARNING] Request error on attempt 5 for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html: 404 Client Error: Not Found for url: https://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:21:20,475 [ERROR] All 5 attempts failed for http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:21:20,475 [INFO] Processing failed URL 2/24: https://www.ovgu.de/en
+2025-05-25 16:21:28,347 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-25 16:21:37,360 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-25 16:21:40,048 [INFO] Process interrupted by user
+2025-05-25 16:38:17,237 [INFO] Starting processing of failed URLs with smart URL fixing
+2025-05-25 16:38:17,237 [INFO] Loaded 24 failed URLs
+2025-05-25 16:38:17,317 [INFO] Found 1446 existing URLs in ovgu_content.jsonl
+2025-05-25 16:38:17,317 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:17,317 [INFO] Fixed URL encoding: https://www.ovgu.de/intranet/en/Latest+news/Extended+opening+hours+of+the+University+Library.html -> https://www.ovgu.de/intranet/en/Latest%20news/Extended%20opening%20hours%20of%20the%20University%20Library.html
+2025-05-25 16:38:17,317 [INFO] Fixed URL encoding: https://www.ovgu.de/intranet/en/Latest+news/In+exchange+with+each+other.html -> https://www.ovgu.de/intranet/en/Latest%20news/In%20exchange%20with%20each%20other.html
+2025-05-25 16:38:17,317 [INFO] Fixed embedded domain: https://www.ovgu.de/intranet/en/link.ovgu.de/austausch -> https://www.link.ovgu.de
+2025-05-25 16:38:17,317 [INFO] Fixed embedded domain: https://www.ovgu.de/intranet/en/link.ovgu.de/link.ovgu.de/austausch -> https://www.link.ovgu.de
+2025-05-25 16:38:17,317 [INFO] Fixed Google Maps URL: https://www.ovgu.de/unimagdeburg/en/International/Incoming+_+Ways+to+the+University/International+Students/Organizing+Your+Stay/www.google.de/maps -> https://www.google.de/maps
+2025-05-25 16:38:17,317 [INFO] Fixed URL encoding: https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Bachelor/www.ovgu.de/erziehungswissenschaft_bachelor.html -> https://www.ovgu.de/unimagdeburg/en/Study/Study%20Programmes/Bachelor/www.ovgu.de/erziehungswissenschaft_bachelor.html
+2025-05-25 16:38:17,318 [INFO] Processing 24 failed URLs (skipping 0 already processed)
+2025-05-25 16:38:17,318 [INFO] Processing failed URL 1/24: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:38:17,318 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:17,318 [INFO] URL was fixed: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:24,389 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:25,040 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:31,702 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:37,944 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:46,836 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:55,455 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:55,456 [WARNING] Request error on attempt 5 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html: 404 Client Error: Not Found for url: https://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:55,456 [ERROR] All 5 attempts failed for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:38:55,457 [INFO] Processing failed URL 2/24: https://www.ovgu.de/en
+2025-05-25 16:39:03,233 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-25 16:39:13,271 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-25 16:39:20,949 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-25 16:39:30,641 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-25 16:39:40,509 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-25 16:39:40,509 [WARNING] Request error on attempt 5 for https://www.ovgu.de/en: 404 Client Error: Not Found for url: https://www.ovgu.de/en
+2025-05-25 16:39:40,509 [ERROR] All 5 attempts failed for https://www.ovgu.de/en
+2025-05-25 16:39:40,509 [INFO] Processing failed URL 3/24: https://www.ovgu.de/en/-p-126
+2025-05-25 16:39:47,267 [WARNING] HTTP error 404 for https://www.ovgu.de/en/-p-126
+2025-05-25 16:39:49,841 [INFO] Process interrupted by user
+2025-05-25 16:43:14,631 [INFO] Starting processing of failed URLs with smart URL fixing and page ID alternatives
+2025-05-25 16:43:14,631 [INFO] Loaded 24 failed URLs
+2025-05-25 16:43:14,708 [INFO] Found 1446 existing URLs in ovgu_content.jsonl
+2025-05-25 16:43:14,708 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:14,708 [INFO] 🚫 Skipping URL (matches skip pattern): https://www.ovgu.de/intranet/en
+2025-05-25 16:43:14,708 [INFO] 🚫 Skipping URL (matches skip pattern): https://www.ovgu.de/intranet/en/Latest+news/Extended+opening+hours+of+the+University+Library.html
+2025-05-25 16:43:14,708 [INFO] 🚫 Skipping URL (matches skip pattern): https://www.ovgu.de/intranet/en/Latest+news/In+exchange+with+each+other.html
+2025-05-25 16:43:14,708 [INFO] 🚫 Skipping URL (matches skip pattern): https://www.ovgu.de/intranet/en/link.ovgu.de/austausch
+2025-05-25 16:43:14,708 [INFO] 🚫 Skipping URL (matches skip pattern): https://www.ovgu.de/intranet/en/link.ovgu.de/link.ovgu.de/austausch
+2025-05-25 16:43:14,708 [INFO] 🚫 Skipping URL (matches skip pattern): https://www.ovgu.de/unimagdeburg/en/International/Incoming+_+Ways+to+the+University/International+Students/Organizing+Your+Stay/www.google.de/maps
+2025-05-25 16:43:14,708 [INFO] Fixed URL encoding: https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Bachelor/www.ovgu.de/erziehungswissenschaft_bachelor.html -> https://www.ovgu.de/unimagdeburg/en/Study/Study%20Programmes/Bachelor/www.ovgu.de/erziehungswissenschaft_bachelor.html
+2025-05-25 16:43:14,709 [INFO] Processing 18 failed URLs (skipping 6 already processed or excluded)
+2025-05-25 16:43:14,709 [INFO] Processing failed URL 1/18: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 16:43:14,709 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:14,709 [INFO] URL was fixed: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:22,157 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:22,652 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:31,218 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:41,151 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:49,242 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:55,280 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:55,281 [WARNING] Request error on attempt 5 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html: 404 Client Error: Not Found for url: https://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:55,281 [ERROR] All 5 attempts failed for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 16:43:55,282 [INFO] Processing failed URL 2/18: https://www.ovgu.de/en
+2025-05-25 16:43:59,861 [INFO] Process interrupted by user
+2025-05-25 21:36:16,753 [INFO] Starting processing of failed URLs with smart URL fixing and page ID alternatives
+2025-05-25 21:36:16,753 [INFO] Loaded 0 failed URLs
+2025-05-25 21:36:16,753 [ERROR] No failed URLs to process
+2025-05-25 21:36:41,049 [INFO] Starting processing of failed URLs with smart URL fixing
+2025-05-25 21:36:41,049 [INFO] Loaded 0 failed URLs
+2025-05-25 21:36:41,049 [ERROR] No failed URLs to process
+2025-05-25 21:37:24,044 [INFO] Starting processing of failed URLs with smart URL fixing
+2025-05-25 21:37:24,045 [INFO] Loaded 24 failed URLs
+2025-05-25 21:37:24,117 [INFO] Found 1446 existing URLs in ovgu_content.jsonl
+2025-05-25 21:37:24,118 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:37:24,118 [INFO] Fixed URL encoding: https://www.ovgu.de/intranet/en/Latest+news/Extended+opening+hours+of+the+University+Library.html -> https://www.ovgu.de/intranet/en/Latest%20news/Extended%20opening%20hours%20of%20the%20University%20Library.html
+2025-05-25 21:37:24,118 [INFO] Fixed URL encoding: https://www.ovgu.de/intranet/en/Latest+news/In+exchange+with+each+other.html -> https://www.ovgu.de/intranet/en/Latest%20news/In%20exchange%20with%20each%20other.html
+2025-05-25 21:37:24,118 [INFO] Fixed embedded domain: https://www.ovgu.de/intranet/en/link.ovgu.de/austausch -> https://www.link.ovgu.de
+2025-05-25 21:37:24,118 [INFO] Fixed embedded domain: https://www.ovgu.de/intranet/en/link.ovgu.de/link.ovgu.de/austausch -> https://www.link.ovgu.de
+2025-05-25 21:37:24,118 [INFO] Fixed Google Maps URL: https://www.ovgu.de/unimagdeburg/en/International/Incoming+_+Ways+to+the+University/International+Students/Organizing+Your+Stay/www.google.de/maps -> https://www.google.de/maps
+2025-05-25 21:37:24,118 [INFO] Fixed URL encoding: https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Bachelor/www.ovgu.de/erziehungswissenschaft_bachelor.html -> https://www.ovgu.de/unimagdeburg/en/Study/Study%20Programmes/Bachelor/www.ovgu.de/erziehungswissenschaft_bachelor.html
+2025-05-25 21:37:24,118 [INFO] Processing 24 failed URLs (skipping 0 already processed)
+2025-05-25 21:37:24,118 [INFO] Processing failed URL 1/24: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html
+2025-05-25 21:37:24,118 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:37:24,118 [INFO] URL was fixed: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:37:31,227 [INFO] Fixed URL encoding: http://www.ovgu.de/en/Study/Full_Time+Studies/Applying+via+uni_assist+e_V_-p-48680.html -> http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:37:31,976 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:37:40,070 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:37:48,056 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:37:58,505 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:38:08,535 [WARNING] HTTP error 404 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:38:08,536 [WARNING] Request error on attempt 5 for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html: 404 Client Error: Not Found for url: https://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:38:08,537 [ERROR] All 5 attempts failed for http://www.ovgu.de/en/Study/Full_Time%20Studies/Applying%20via%20uni_assist%20e_V_-p-48680.html
+2025-05-25 21:38:08,538 [INFO] Processing failed URL 2/24: https://www.ovgu.de/en
+2025-05-25 21:38:14,884 [WARNING] HTTP error 404 for https://www.ovgu.de/en
+2025-05-25 21:38:23,079 [INFO] Process interrupted by user
